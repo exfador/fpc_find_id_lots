@@ -19,4 +19,4 @@
 > [!NOTE]
 > Меняется только фильтр поиска. Все объявления остаются на FunPay.
 
-[<kbd>Код плагина</kbd>](lots_find_id.py) · [<kbd>Список активных заказов</kbd>](https://github.com/exfador/check_active_orders)
+[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-kod-plagina-1544.svg" alt="Код плагина" align="middle">](lots_find_id.py) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-spisok-aktivnyh-zakazov-926e.svg" alt="Список активных заказов" align="middle">](https://github.com/exfador/check_active_orders)
