@@ -1,5 +1,3 @@
-![ID лотов FunPay](https://raw.githubusercontent.com/exfador/exfador/fdb1a880080dd2e3558e6246f057c2256d9ee6ba/assets/cxh-fpc_find_id_lots.png)
-
 # Поиск лотов FunPay по подкатегориям
 
 Сохраните нужные подкатегории в Telegram один раз. Когда понадобятся ID лотов, запустите поиск по готовому списку.
